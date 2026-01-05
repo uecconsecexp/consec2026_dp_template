@@ -2,7 +2,8 @@ import numpy as np
 
 
 RNG = np.random.default_rng(2025)
-
+SENSITIVITY = 1 / 2000 # 正確な値では無いが，わかりやすさのため
+EPSILON = .1
 
 
 def main() -> None:
