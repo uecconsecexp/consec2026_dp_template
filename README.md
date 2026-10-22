@@ -1,11 +1,9 @@
 # 差分プライバシー
 
-渡邉洋平，並木拓海，大谷常斗，淺野京一，金廣理央，岸川駿平
-
 ## 課題データのダウンロード＆プロジェクト同期
 ```sh
-$ git clone https://github.com/uecconsecexp/consec2025_dp_template.git
-$ cd consec2025_dp_template
+$ git clone https://github.com/uecconsecexp/consec2026_dp_template.git
+$ cd consec2026_dp_template
 $ uv sync
 ```
 
@@ -149,7 +147,7 @@ $$
   - `dprime_noisy_stat_age.csv`
   - `dprime_noisy_stat_job.csv`
 - レポートファイル
-  - ファイル名：`week3_report_{学籍番号}_{氏名}.pdf`
+  - ファイル名：`week1_report_{学籍番号}_{氏名}.pdf`
   - 内容
     - 課題1：実行結果
     - 課題3：推定結果
@@ -160,7 +158,7 @@ $$
 ### ディレクトリ構成
 
 ```
-week3_{学籍番号}_{氏名}
+week1_{学籍番号}_{氏名}
 ├── assignment2.py
 ├── assignment3.py
 ├── assignment4.py
@@ -179,7 +177,7 @@ week3_{学籍番号}_{氏名}
 ├── pyproject.toml
 ├── README.md
 ├── uv.lock
-└── week3_report_{学籍番号}_{氏名}.pdf
+└── week1_report_{学籍番号}_{氏名}.pdf
 ```
 
 ### 注意点
