@@ -1,6 +1,9 @@
 # 差分プライバシー
 
 ## 課題データのダウンロード＆プロジェクト同期
+本実験では，Git と[uv](https://github.com/astral-sh/uv)を利用します．
+IEDへのインストール方法や基本的な使い方はuvの参考資料を参照して下さい．
+
 ```sh
 $ git clone https://github.com/uecconsecexp/consec2026_dp_template.git
 $ cd consec2026_dp_template
